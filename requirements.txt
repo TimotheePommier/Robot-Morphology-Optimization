@@ -1,0 +1,20 @@
+# Python 3.10.11
+
+# Core data manipulation and visualization
+numpy==1.23.5
+pandas
+matplotlib
+
+# Machine learning
+scikit-learn
+scipy
+xgboost
+
+# Hyperparameter optimization
+optuna
+
+# Dataset
+design-bench==2.0.20
+
+# Jupyter notebook support
+ipykernel
