@@ -32,8 +32,6 @@ The dataset files were retrieved from the [Hugging Face Design-Bench data reposi
 
 - Windows 10/11
 - Python 3.10.11
-- PowerShell
-- Internet connection
 
 ### 2. Create the environment
 
